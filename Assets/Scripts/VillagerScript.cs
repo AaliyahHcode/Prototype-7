@@ -14,6 +14,7 @@ public class VillagerScript : MonoBehaviour
     private bool playerNearby;
     private PlayerScript player;
     private VillagerManager villagerManager;
+    
 
     void Start()
     {
@@ -40,7 +41,7 @@ public class VillagerScript : MonoBehaviour
 
     void Update()
     {
-        if (playerNearby && Input.GetKeyDown(KeyCode.D))
+        if (playerNearby && Input.GetKeyDown(KeyCode.D)) //deliver
         {
             GiveItem();
         } 
@@ -48,10 +49,10 @@ public class VillagerScript : MonoBehaviour
 
     void GiveItem()
     {
-        if (player.currentItem == wantedItem)
+        if (player.inventory.Contains(wantedItem))
         {
             Debug.Log("Villager helped");
-            player.currentItem = PlayerScript.ItemType.None;
+            player.inventory.Remove(wantedItem);
             player.EquipPickaxe();
             villagerManager.SpawnVillager();
 

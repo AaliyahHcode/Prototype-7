@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 
 public class GetFruit : MonoBehaviour
@@ -5,6 +6,7 @@ public class GetFruit : MonoBehaviour
     // when the player hits g, near the tree tag (get fruit or wood) or treasure chest (get coin)  or well (get water)note then grab the item and press D to drop the item off to the hightlighted villager.
     private GameObject nearObj;
     private PlayerScript player;
+    public TextMeshProUGUI itemEquippedWith;
 
     void Start()
     {
@@ -14,18 +16,22 @@ public class GetFruit : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.G))
+        if (Input.GetKeyDown(KeyCode.G)) //grab
         {
             GatherItem();
+        }
+        if (Input.GetKeyDown(KeyCode.T)) //toss
+        {
+            TossItem();
         }
     }
 
     void GatherItem()
     {
         // check if already carrying smthn
-        if (player.currentItem != PlayerScript.ItemType.None)
+        if (player.inventory.Count >= player.maxInventorySize)
         {
-            Debug.Log("Already carrying something!");
+            Debug.Log("Inventory Full");
             return;
         }
 
@@ -36,30 +42,61 @@ public class GetFruit : MonoBehaviour
         {
             if(Random.Range(0,2) == 0)
             {
-                player.SetItem(PlayerScript.ItemType.Fruit);
+                player.inventory.Add(PlayerScript.ItemType.Fruit);
                 Debug.Log("Got Fruit");
+                UpdateInventoryUI();
 
             }
             else
             {
-                player.SetItem(PlayerScript.ItemType.Wood);
+                player.inventory.Add(PlayerScript.ItemType.Wood);
                 Debug.Log("Got Wood");
+                UpdateInventoryUI();
             }
         }
 
         else if (nearObj.CompareTag("Treasure"))
         {
-            player.SetItem(PlayerScript.ItemType.Coin);
+            player.inventory.Add(PlayerScript.ItemType.Coin);
             Debug.Log("Got Coin");
+            UpdateInventoryUI();
 
         }
 
         else if (nearObj.CompareTag("Well"))
         {
             player.EquipBucket();
-            player.SetItem(PlayerScript.ItemType.Water);
+            player.inventory.Add(PlayerScript.ItemType.Water);
             Debug.Log("Got Water");
+            UpdateInventoryUI();
 
+        }
+    }
+
+    void TossItem()
+    {
+        if (player.inventory.Count == 0)
+        {
+            Debug.Log("Nothing to toss");
+            return;
+        }
+
+        PlayerScript.ItemType itemToRemove =
+            player.inventory[player.inventory.Count - 1];
+
+        Debug.Log(itemToRemove + " Tossed");
+
+        player.inventory.RemoveAt(player.inventory.Count - 1);
+
+        UpdateInventoryUI();
+    }
+
+    void UpdateInventoryUI()
+    {
+        itemEquippedWith.text = "Inventory:";
+        foreach (PlayerScript.ItemType item in player.inventory)
+        {
+            itemEquippedWith.text += item + "\n";
         }
     }
 

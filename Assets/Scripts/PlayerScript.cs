@@ -13,14 +13,13 @@ public class PlayerScript : MonoBehaviour
 
     private bool isMoving = false;
 
-    public ItemType currentItem = ItemType.None;
+    public List<ItemType> inventory = new List<ItemType>();
+    public int maxInventorySize = 5;
     public GameObject pickaxeSprite;
     public GameObject bucketSprite;
+    
 
-    public void SetItem(ItemType item)
-    {
-        currentItem = item;
-    }
+  
 
     void Update()
     {
@@ -54,6 +53,14 @@ public class PlayerScript : MonoBehaviour
     }
 
     //inventory
+    public bool AddItem(ItemType item)
+    {
+        if (inventory.Count >= maxInventorySize)
+            return false;
+        inventory.Add(item);
+        return true;
+    }
+
     public enum ItemType
     {
         None,Fruit, Wood, Coin, Water
