@@ -740,9 +740,10 @@ GameObject:
   - component: {fileID: 35978129}
   - component: {fileID: 35978128}
   - component: {fileID: 35978130}
+  - component: {fileID: 35978131}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_12 (9)
-  m_TagString: Tree
+  m_TagString: Fruit
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -858,6 +859,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.16, y: 0.17}
   m_Direction: 0
+--- !u!114 &35978131
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 35978127}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: e2d95eb3a0f9e5c45a4606b82207e206, type: 2}
+  equipBucket: 0
 --- !u!1 &37441936
 GameObject:
   m_ObjectHideFlags: 0
@@ -1190,6 +1205,7 @@ GameObject:
   - component: {fileID: 48577843}
   - component: {fileID: 48577842}
   - component: {fileID: 48577844}
+  - component: {fileID: 48577845}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_6
   m_TagString: Tree
@@ -1308,6 +1324,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.14, y: 0.17}
   m_Direction: 0
+--- !u!114 &48577845
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 48577841}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 48f49fa45257d3e4ab021c248bd82505, type: 2}
+  equipBucket: 0
 --- !u!1 &52733888
 GameObject:
   m_ObjectHideFlags: 0
@@ -1672,8 +1702,9 @@ GameObject:
   - component: {fileID: 58711839}
   - component: {fileID: 58711841}
   - component: {fileID: 58711840}
+  - component: {fileID: 58711842}
   m_Layer: 5
-  m_Name: Slot
+  m_Name: Slot1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1690,7 +1721,8 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.75, y: 0.75, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 103779539}
   m_Father: {fileID: 1605066153}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1736,6 +1768,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 58711838}
   m_CullTransparentMesh: 1
+--- !u!114 &58711842
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 58711838}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8de164435f6ad184a8860d8d6d8c5a69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlot
+  icon: {fileID: 103779540}
 --- !u!1 &59000015
 GameObject:
   m_ObjectHideFlags: 0
@@ -2067,6 +2112,7 @@ GameObject:
   m_Component:
   - component: {fileID: 70445889}
   - component: {fileID: 70445888}
+  - component: {fileID: 70445890}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_18
   m_TagString: Tree
@@ -2148,6 +2194,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 33732255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &70445890
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 70445887}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &73242974
 GameObject:
   m_ObjectHideFlags: 0
@@ -2586,6 +2646,7 @@ GameObject:
   m_Component:
   - component: {fileID: 92795715}
   - component: {fileID: 92795714}
+  - component: {fileID: 92795716}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_12 (8)
   m_TagString: FakeTree
@@ -2667,6 +2728,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 33732255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &92795716
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 92795713}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &101049383
 GameObject:
   m_ObjectHideFlags: 0
@@ -2884,6 +2959,81 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &103779538
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 103779539}
+  - component: {fileID: 103779541}
+  - component: {fileID: 103779540}
+  m_Layer: 5
+  m_Name: Icon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &103779539
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 103779538}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 58711839}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &103779540
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 103779538}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &103779541
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 103779538}
+  m_CullTransparentMesh: 1
 --- !u!1 &105997757
 GameObject:
   m_ObjectHideFlags: 0
@@ -3216,6 +3366,7 @@ GameObject:
   - component: {fileID: 127533310}
   - component: {fileID: 127533312}
   - component: {fileID: 127533311}
+  - component: {fileID: 127533313}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_16 (2)
   m_TagString: Treasure
@@ -3343,6 +3494,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &127533313
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 127533309}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 44e3cdd90274bce44a0b9cd0a585fa4a, type: 2}
+  equipBucket: 0
 --- !u!1 &133597975
 GameObject:
   m_ObjectHideFlags: 0
@@ -3995,6 +4160,7 @@ GameObject:
   m_Component:
   - component: {fileID: 146643122}
   - component: {fileID: 146643121}
+  - component: {fileID: 146643123}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_13 (4)
   m_TagString: FakeTree
@@ -4076,6 +4242,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 33732255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &146643123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 146643120}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &152326923
 GameObject:
   m_ObjectHideFlags: 0
@@ -6458,6 +6638,7 @@ GameObject:
   - component: {fileID: 263940984}
   - component: {fileID: 263940986}
   - component: {fileID: 263940985}
+  - component: {fileID: 263940987}
   m_Layer: 5
   m_Name: InventoryContainer
   m_TagString: Untagged
@@ -6523,6 +6704,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 263940983}
   m_CullTransparentMesh: 1
+--- !u!114 &263940987
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 263940983}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2de1c6400d0a5964d9cfeabe55ad6def, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryUI
+  inventory: {fileID: 678042311}
+  slots:
+  - {fileID: 58711842}
+  - {fileID: 485021671}
+  - {fileID: 726611478}
+  - {fileID: 1902216705}
+  - {fileID: 945898890}
 --- !u!1 &267463067
 GameObject:
   m_ObjectHideFlags: 0
@@ -6641,6 +6841,7 @@ GameObject:
   - component: {fileID: 281115733}
   - component: {fileID: 281115732}
   - component: {fileID: 281115734}
+  - component: {fileID: 281115735}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_6 (1)
   m_TagString: Tree
@@ -6759,6 +6960,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.14, y: 0.17}
   m_Direction: 0
+--- !u!114 &281115735
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 281115731}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 48f49fa45257d3e4ab021c248bd82505, type: 2}
+  equipBucket: 0
 --- !u!1 &287728859
 GameObject:
   m_ObjectHideFlags: 0
@@ -6983,6 +7198,7 @@ GameObject:
   m_Component:
   - component: {fileID: 307941357}
   - component: {fileID: 307941356}
+  - component: {fileID: 307941358}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_12 (6)
   m_TagString: Tree
@@ -7064,6 +7280,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 33732255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &307941358
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 307941355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &310584467
 GameObject:
   m_ObjectHideFlags: 0
@@ -7075,9 +7305,10 @@ GameObject:
   - component: {fileID: 310584469}
   - component: {fileID: 310584468}
   - component: {fileID: 310584470}
+  - component: {fileID: 310584471}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_13 (3)
-  m_TagString: Tree
+  m_TagString: Fruit
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -7193,6 +7424,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.16, y: 0.17}
   m_Direction: 0
+--- !u!114 &310584471
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 310584467}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: e2d95eb3a0f9e5c45a4606b82207e206, type: 2}
+  equipBucket: 0
 --- !u!1 &313685471
 GameObject:
   m_ObjectHideFlags: 0
@@ -7432,6 +7677,7 @@ GameObject:
   - component: {fileID: 320769643}
   - component: {fileID: 320769642}
   - component: {fileID: 320769644}
+  - component: {fileID: 320769645}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_6 (6)
   m_TagString: Tree
@@ -7550,6 +7796,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.14, y: 0.17}
   m_Direction: 0
+--- !u!114 &320769645
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 320769641}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 48f49fa45257d3e4ab021c248bd82505, type: 2}
+  equipBucket: 0
 --- !u!1 &327894382
 GameObject:
   m_ObjectHideFlags: 0
@@ -7759,6 +8019,7 @@ GameObject:
   - component: {fileID: 332783792}
   - component: {fileID: 332783791}
   - component: {fileID: 332783793}
+  - component: {fileID: 332783794}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_16 (1)
   m_TagString: Treasure
@@ -7877,6 +8138,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.14, y: 0.15}
   m_Direction: 0
+--- !u!114 &332783794
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 332783790}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &341848597
 GameObject:
   m_ObjectHideFlags: 0
@@ -9727,6 +10002,81 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &430996911
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 430996912}
+  - component: {fileID: 430996914}
+  - component: {fileID: 430996913}
+  m_Layer: 5
+  m_Name: Icon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &430996912
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 430996911}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 726611477}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &430996913
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 430996911}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &430996914
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 430996911}
+  m_CullTransparentMesh: 1
 --- !u!1 &431816473
 GameObject:
   m_ObjectHideFlags: 0
@@ -9951,9 +10301,10 @@ GameObject:
   m_Component:
   - component: {fileID: 434526485}
   - component: {fileID: 434526484}
+  - component: {fileID: 434526486}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_18 (5)
-  m_TagString: Tree
+  m_TagString: Fruit
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -10032,6 +10383,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 33732255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &434526486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 434526483}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: e2d95eb3a0f9e5c45a4606b82207e206, type: 2}
+  equipBucket: 0
 --- !u!1 &444636712
 GameObject:
   m_ObjectHideFlags: 0
@@ -10149,6 +10514,7 @@ GameObject:
   m_Component:
   - component: {fileID: 450448653}
   - component: {fileID: 450448652}
+  - component: {fileID: 450448654}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_18 (8)
   m_TagString: FakeTree
@@ -10230,6 +10596,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 33732255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &450448654
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450448651}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &451536004
 GameObject:
   m_ObjectHideFlags: 0
@@ -10561,6 +10941,7 @@ GameObject:
   m_Component:
   - component: {fileID: 466496018}
   - component: {fileID: 466496017}
+  - component: {fileID: 466496019}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_18 (7)
   m_TagString: FakeTree
@@ -10642,6 +11023,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 33732255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &466496019
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 466496016}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &469727647
 GameObject:
   m_ObjectHideFlags: 0
@@ -11102,6 +11497,96 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &485021669
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 485021670}
+  - component: {fileID: 485021673}
+  - component: {fileID: 485021672}
+  - component: {fileID: 485021671}
+  m_Layer: 5
+  m_Name: Slot2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &485021670
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 485021669}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.75, y: 0.75, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1641801821}
+  m_Father: {fileID: 1605066153}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &485021671
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 485021669}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8de164435f6ad184a8860d8d6d8c5a69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlot
+  icon: {fileID: 1641801822}
+--- !u!114 &485021672
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 485021669}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.5882353}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &485021673
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 485021669}
+  m_CullTransparentMesh: 1
 --- !u!1 &486121439
 GameObject:
   m_ObjectHideFlags: 0
@@ -11433,6 +11918,7 @@ GameObject:
   m_Component:
   - component: {fileID: 495568205}
   - component: {fileID: 495568204}
+  - component: {fileID: 495568206}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_24
   m_TagString: Arrow
@@ -11514,6 +12000,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 33732255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &495568206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 495568203}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &495772812
 GameObject:
   m_ObjectHideFlags: 0
@@ -11829,6 +12329,7 @@ GameObject:
   m_Component:
   - component: {fileID: 518320344}
   - component: {fileID: 518320343}
+  - component: {fileID: 518320345}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_13 (6)
   m_TagString: FakeTree
@@ -11910,6 +12411,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 33732255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &518320345
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 518320342}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &526255831
 GameObject:
   m_ObjectHideFlags: 0
@@ -13770,6 +14285,7 @@ GameObject:
   m_Component:
   - component: {fileID: 595753967}
   - component: {fileID: 595753966}
+  - component: {fileID: 595753968}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_13 (7)
   m_TagString: FakeTree
@@ -13851,6 +14367,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 33732255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &595753968
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 595753965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &596498953
 GameObject:
   m_ObjectHideFlags: 0
@@ -15036,6 +15566,81 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &671641134
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 671641135}
+  - component: {fileID: 671641137}
+  - component: {fileID: 671641136}
+  m_Layer: 5
+  m_Name: Icon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &671641135
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 671641134}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 757199424}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &671641136
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 671641134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &671641137
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 671641134}
+  m_CullTransparentMesh: 1
 --- !u!1 &678042304 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2660956427569331973, guid: e047ac2d8c95c374c968c8bcd60e3978, type: 3}
@@ -15178,6 +15783,7 @@ GameObject:
   - component: {fileID: 688592083}
   - component: {fileID: 688592082}
   - component: {fileID: 688592084}
+  - component: {fileID: 688592085}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_18 (6)
   m_TagString: Tree
@@ -15296,6 +15902,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.16, y: 0.33}
   m_Direction: 0
+--- !u!114 &688592085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 688592081}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 48f49fa45257d3e4ab021c248bd82505, type: 2}
+  equipBucket: 0
 --- !u!1 &689865725
 GameObject:
   m_ObjectHideFlags: 0
@@ -15307,6 +15927,7 @@ GameObject:
   - component: {fileID: 689865727}
   - component: {fileID: 689865726}
   - component: {fileID: 689865728}
+  - component: {fileID: 689865729}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_12
   m_TagString: Tree
@@ -15425,6 +16046,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.16, y: 0.17}
   m_Direction: 0
+--- !u!114 &689865729
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 689865725}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 48f49fa45257d3e4ab021c248bd82505, type: 2}
+  equipBucket: 0
 --- !u!1 &690667387
 GameObject:
   m_ObjectHideFlags: 0
@@ -16399,6 +17034,7 @@ GameObject:
   - component: {fileID: 723244439}
   - component: {fileID: 723244438}
   - component: {fileID: 723244440}
+  - component: {fileID: 723244441}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_27
   m_TagString: Well
@@ -16526,6 +17162,20 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.14, y: 0.15}
   m_EdgeRadius: 0
+--- !u!114 &723244441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 723244437}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 9e411c77f74b97544ac5ddf0e6253777, type: 2}
+  equipBucket: 1
 --- !u!1 &724932667
 GameObject:
   m_ObjectHideFlags: 0
@@ -16633,6 +17283,96 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &726611476
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 726611477}
+  - component: {fileID: 726611480}
+  - component: {fileID: 726611479}
+  - component: {fileID: 726611478}
+  m_Layer: 5
+  m_Name: Slot3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &726611477
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 726611476}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.75, y: 0.75, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 430996912}
+  m_Father: {fileID: 1605066153}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &726611478
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 726611476}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8de164435f6ad184a8860d8d6d8c5a69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlot
+  icon: {fileID: 430996913}
+--- !u!114 &726611479
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 726611476}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.5882353}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &726611480
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 726611476}
+  m_CullTransparentMesh: 1
 --- !u!1 &736506621
 GameObject:
   m_ObjectHideFlags: 0
@@ -17596,6 +18336,96 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &757199423
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 757199424}
+  - component: {fileID: 757199427}
+  - component: {fileID: 757199426}
+  - component: {fileID: 757199425}
+  m_Layer: 5
+  m_Name: Slot6
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &757199424
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 757199423}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.75, y: 0.75, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 671641135}
+  m_Father: {fileID: 1605066153}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 600, y: -50}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &757199425
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 757199423}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8de164435f6ad184a8860d8d6d8c5a69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlot
+  icon: {fileID: 671641136}
+--- !u!114 &757199426
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 757199423}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.5882353}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &757199427
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 757199423}
+  m_CullTransparentMesh: 1
 --- !u!1 &760507012
 GameObject:
   m_ObjectHideFlags: 0
@@ -19457,6 +20287,7 @@ GameObject:
   - component: {fileID: 831763097}
   - component: {fileID: 831763099}
   - component: {fileID: 831763098}
+  - component: {fileID: 831763100}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_18 (10)
   m_TagString: Tree
@@ -19575,6 +20406,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &831763100
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 831763096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &833325963
 GameObject:
   m_ObjectHideFlags: 0
@@ -21403,6 +22248,7 @@ GameObject:
   - component: {fileID: 941323226}
   - component: {fileID: 941323225}
   - component: {fileID: 941323227}
+  - component: {fileID: 941323228}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_6 (5)
   m_TagString: Tree
@@ -21521,6 +22367,110 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.14, y: 0.17}
   m_Direction: 0
+--- !u!114 &941323228
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 941323224}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
+--- !u!1 &945898888
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 945898889}
+  - component: {fileID: 945898892}
+  - component: {fileID: 945898891}
+  - component: {fileID: 945898890}
+  m_Layer: 5
+  m_Name: Slot5
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &945898889
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 945898888}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.75, y: 0.75, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1845548852}
+  m_Father: {fileID: 1605066153}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &945898890
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 945898888}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8de164435f6ad184a8860d8d6d8c5a69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlot
+  icon: {fileID: 1845548853}
+--- !u!114 &945898891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 945898888}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.5882353}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &945898892
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 945898888}
+  m_CullTransparentMesh: 1
 --- !u!1 &949681523
 GameObject:
   m_ObjectHideFlags: 0
@@ -22264,6 +23214,7 @@ GameObject:
   m_Component:
   - component: {fileID: 969993833}
   - component: {fileID: 969993834}
+  - component: {fileID: 969993835}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_32 (2)
   m_TagString: Arrow
@@ -22345,6 +23296,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &969993835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 969993832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &970904051
 GameObject:
   m_ObjectHideFlags: 0
@@ -23925,6 +24890,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1069906673}
   - component: {fileID: 1069906672}
+  - component: {fileID: 1069906674}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_6 (2)
   m_TagString: Untagged
@@ -24006,6 +24972,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 33732255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1069906674
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1069906671}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &1071227025
 GameObject:
   m_ObjectHideFlags: 0
@@ -24260,6 +25240,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1077163931}
   - component: {fileID: 1077163930}
+  - component: {fileID: 1077163932}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_32
   m_TagString: Arrow
@@ -24341,6 +25322,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 33732255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1077163932
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1077163929}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &1084300188
 GameObject:
   m_ObjectHideFlags: 0
@@ -26609,6 +27604,7 @@ GameObject:
   - component: {fileID: 1151713469}
   - component: {fileID: 1151713471}
   - component: {fileID: 1151713470}
+  - component: {fileID: 1151713472}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_6 (9)
   m_TagString: Tree
@@ -26727,6 +27723,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1151713472
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1151713468}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 48f49fa45257d3e4ab021c248bd82505, type: 2}
+  equipBucket: 0
 --- !u!1 &1153260253
 GameObject:
   m_ObjectHideFlags: 0
@@ -28771,6 +29781,7 @@ GameObject:
   - component: {fileID: 1214968639}
   - component: {fileID: 1214968638}
   - component: {fileID: 1214968640}
+  - component: {fileID: 1214968641}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_16
   m_TagString: Treasure
@@ -28898,6 +29909,20 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.14, y: 0.15}
   m_EdgeRadius: 0
+--- !u!114 &1214968641
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1214968637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &1221879906
 GameObject:
   m_ObjectHideFlags: 0
@@ -29657,9 +30682,10 @@ GameObject:
   m_Component:
   - component: {fileID: 1258665406}
   - component: {fileID: 1258665407}
+  - component: {fileID: 1258665408}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_12 (10)
-  m_TagString: FakeTree
+  m_TagString: Fruit
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -29738,6 +30764,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1258665408
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1258665405}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: e2d95eb3a0f9e5c45a4606b82207e206, type: 2}
+  equipBucket: 0
 --- !u!1 &1262199382
 GameObject:
   m_ObjectHideFlags: 0
@@ -29840,6 +30880,7 @@ GameObject:
   - component: {fileID: 1272049937}
   - component: {fileID: 1272049939}
   - component: {fileID: 1272049938}
+  - component: {fileID: 1272049940}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_12 (11)
   m_TagString: Tree
@@ -29958,6 +30999,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1272049940
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1272049936}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 48f49fa45257d3e4ab021c248bd82505, type: 2}
+  equipBucket: 0
 --- !u!1 &1272241446
 GameObject:
   m_ObjectHideFlags: 0
@@ -31245,9 +32300,10 @@ GameObject:
   - component: {fileID: 1315385027}
   - component: {fileID: 1315385029}
   - component: {fileID: 1315385028}
+  - component: {fileID: 1315385030}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_12 (13)
-  m_TagString: Tree
+  m_TagString: Fruit
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -31363,6 +32419,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1315385030
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1315385026}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: e2d95eb3a0f9e5c45a4606b82207e206, type: 2}
+  equipBucket: 0
 --- !u!1 &1315908257
 GameObject:
   m_ObjectHideFlags: 0
@@ -32557,6 +33627,26 @@ PrefabInstance:
       propertyPath: requestText
       value: 
       objectReference: {fileID: 1074560130}
+    - target: {fileID: 6942180230804149985, guid: 1021ec994d635c94482d721f0728c533, type: 3}
+      propertyPath: possibleRequests.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 6942180230804149985, guid: 1021ec994d635c94482d721f0728c533, type: 3}
+      propertyPath: 'possibleRequests.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 44e3cdd90274bce44a0b9cd0a585fa4a, type: 2}
+    - target: {fileID: 6942180230804149985, guid: 1021ec994d635c94482d721f0728c533, type: 3}
+      propertyPath: 'possibleRequests.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: e2d95eb3a0f9e5c45a4606b82207e206, type: 2}
+    - target: {fileID: 6942180230804149985, guid: 1021ec994d635c94482d721f0728c533, type: 3}
+      propertyPath: 'possibleRequests.Array.data[2]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 9e411c77f74b97544ac5ddf0e6253777, type: 2}
+    - target: {fileID: 6942180230804149985, guid: 1021ec994d635c94482d721f0728c533, type: 3}
+      propertyPath: 'possibleRequests.Array.data[3]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 48f49fa45257d3e4ab021c248bd82505, type: 2}
     m_RemovedComponents:
     - {fileID: -5682339371163769685, guid: 1021ec994d635c94482d721f0728c533, type: 3}
     m_RemovedGameObjects:
@@ -33752,6 +34842,7 @@ GameObject:
   - component: {fileID: 1394239951}
   - component: {fileID: 1394239953}
   - component: {fileID: 1394239952}
+  - component: {fileID: 1394239954}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_8 (1)
   m_TagString: Tree
@@ -33870,6 +34961,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1394239954
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1394239950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 48f49fa45257d3e4ab021c248bd82505, type: 2}
+  equipBucket: 0
 --- !u!1 &1397508019
 GameObject:
   m_ObjectHideFlags: 0
@@ -33881,9 +34986,10 @@ GameObject:
   - component: {fileID: 1397508021}
   - component: {fileID: 1397508020}
   - component: {fileID: 1397508022}
+  - component: {fileID: 1397508023}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_8
-  m_TagString: Tree
+  m_TagString: Fruit
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -33999,6 +35105,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.14, y: 0.17}
   m_Direction: 0
+--- !u!114 &1397508023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1397508019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: e2d95eb3a0f9e5c45a4606b82207e206, type: 2}
+  equipBucket: 0
 --- !u!1 &1400462233
 GameObject:
   m_ObjectHideFlags: 0
@@ -34213,6 +35333,81 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &1408447924
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1408447925}
+  - component: {fileID: 1408447927}
+  - component: {fileID: 1408447926}
+  m_Layer: 5
+  m_Name: Icon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1408447925
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1408447924}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1902216704}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1408447926
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1408447924}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1408447927
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1408447924}
+  m_CullTransparentMesh: 1
 --- !u!1 &1409021018
 GameObject:
   m_ObjectHideFlags: 0
@@ -35170,6 +36365,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1451867834}
   - component: {fileID: 1451867833}
+  - component: {fileID: 1451867835}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_13 (2)
   m_TagString: FakeTree
@@ -35251,6 +36447,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 33732255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1451867835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1451867832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &1460726816
 GameObject:
   m_ObjectHideFlags: 0
@@ -36011,6 +37221,7 @@ GameObject:
   - component: {fileID: 1492867618}
   - component: {fileID: 1492867617}
   - component: {fileID: 1492867619}
+  - component: {fileID: 1492867620}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_13 (8)
   m_TagString: Tree
@@ -36129,6 +37340,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.16, y: 0.17}
   m_Direction: 0
+--- !u!114 &1492867620
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1492867616}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &1496396068
 GameObject:
   m_ObjectHideFlags: 0
@@ -38951,12 +40176,17 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 58711839}
+  - {fileID: 485021670}
+  - {fileID: 726611477}
+  - {fileID: 1902216704}
+  - {fileID: 945898889}
+  - {fileID: 757199424}
   m_Father: {fileID: 263940984}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -41}
-  m_SizeDelta: {x: 650, y: 300}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 393, y: 53.07779}
+  m_SizeDelta: {x: 650, y: 106.1556}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1605066154
 MonoBehaviour:
@@ -39559,6 +40789,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1620388852}
   - component: {fileID: 1620388851}
+  - component: {fileID: 1620388853}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_32 (1)
   m_TagString: Arrow
@@ -39640,6 +40871,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 33732255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1620388853
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1620388850}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &1624654926
 GameObject:
   m_ObjectHideFlags: 0
@@ -39971,6 +41216,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1640160674}
   - component: {fileID: 1640160673}
+  - component: {fileID: 1640160675}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_12 (7)
   m_TagString: Tree
@@ -40052,6 +41298,95 @@ Transform:
   m_Children: []
   m_Father: {fileID: 33732255}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1640160675
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1640160672}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
+--- !u!1 &1641801820
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1641801821}
+  - component: {fileID: 1641801823}
+  - component: {fileID: 1641801822}
+  m_Layer: 5
+  m_Name: Icon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1641801821
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1641801820}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 485021670}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1641801822
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1641801820}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1641801823
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1641801820}
+  m_CullTransparentMesh: 1
 --- !u!1 &1655946286
 GameObject:
   m_ObjectHideFlags: 0
@@ -42540,6 +43875,7 @@ GameObject:
   - component: {fileID: 1726542683}
   - component: {fileID: 1726542682}
   - component: {fileID: 1726542684}
+  - component: {fileID: 1726542685}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_12 (5)
   m_TagString: Tree
@@ -42658,6 +43994,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.16, y: 0.17}
   m_Direction: 0
+--- !u!114 &1726542685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1726542681}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 48f49fa45257d3e4ab021c248bd82505, type: 2}
+  equipBucket: 0
 --- !u!1 &1742270193
 GameObject:
   m_ObjectHideFlags: 0
@@ -42775,6 +44125,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1745796547}
   - component: {fileID: 1745796548}
+  - component: {fileID: 1745796549}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_6 (8)
   m_TagString: FakeTree
@@ -42856,6 +44207,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1745796549
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1745796546}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &1751703010
 GameObject:
   m_ObjectHideFlags: 0
@@ -42974,9 +44339,10 @@ GameObject:
   - component: {fileID: 1755524937}
   - component: {fileID: 1755524939}
   - component: {fileID: 1755524938}
+  - component: {fileID: 1755524940}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_13 (9)
-  m_TagString: Tree
+  m_TagString: Fruit
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -43092,6 +44458,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1755524940
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1755524936}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: e2d95eb3a0f9e5c45a4606b82207e206, type: 2}
+  equipBucket: 0
 --- !u!1 &1768743726
 GameObject:
   m_ObjectHideFlags: 0
@@ -44601,6 +45981,7 @@ GameObject:
   - component: {fileID: 1844992624}
   - component: {fileID: 1844992623}
   - component: {fileID: 1844992625}
+  - component: {fileID: 1844992626}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_18 (2)
   m_TagString: Tree
@@ -44719,6 +46100,95 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.16, y: 0.33}
   m_Direction: 0
+--- !u!114 &1844992626
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1844992622}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 48f49fa45257d3e4ab021c248bd82505, type: 2}
+  equipBucket: 0
+--- !u!1 &1845548851
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1845548852}
+  - component: {fileID: 1845548854}
+  - component: {fileID: 1845548853}
+  m_Layer: 5
+  m_Name: Icon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1845548852
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1845548851}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 945898889}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1845548853
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1845548851}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1845548854
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1845548851}
+  m_CullTransparentMesh: 1
 --- !u!1 &1845631262
 GameObject:
   m_ObjectHideFlags: 0
@@ -45891,6 +47361,7 @@ GameObject:
   - component: {fileID: 1891198245}
   - component: {fileID: 1891198247}
   - component: {fileID: 1891198246}
+  - component: {fileID: 1891198248}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_6 (7)
   m_TagString: Tree
@@ -46009,6 +47480,110 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1891198248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1891198244}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 48f49fa45257d3e4ab021c248bd82505, type: 2}
+  equipBucket: 0
+--- !u!1 &1902216703
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1902216704}
+  - component: {fileID: 1902216707}
+  - component: {fileID: 1902216706}
+  - component: {fileID: 1902216705}
+  m_Layer: 5
+  m_Name: Slot4
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1902216704
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1902216703}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.75, y: 0.75, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1408447925}
+  m_Father: {fileID: 1605066153}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1902216705
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1902216703}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8de164435f6ad184a8860d8d6d8c5a69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventorySlot
+  icon: {fileID: 1408447926}
+--- !u!114 &1902216706
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1902216703}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.5882353}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1902216707
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1902216703}
+  m_CullTransparentMesh: 1
 --- !u!1 &1902356504
 GameObject:
   m_ObjectHideFlags: 0
@@ -47518,6 +49093,7 @@ GameObject:
   - component: {fileID: 1960429272}
   - component: {fileID: 1960429271}
   - component: {fileID: 1960429273}
+  - component: {fileID: 1960429274}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_12 (2)
   m_TagString: Tree
@@ -47636,6 +49212,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.16, y: 0.17}
   m_Direction: 0
+--- !u!114 &1960429274
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1960429270}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 48f49fa45257d3e4ab021c248bd82505, type: 2}
+  equipBucket: 0
 --- !u!1 &1960530978
 GameObject:
   m_ObjectHideFlags: 0
@@ -48181,6 +49771,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1976361584}
   - component: {fileID: 1976361585}
+  - component: {fileID: 1976361586}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_12 (12)
   m_TagString: Tree
@@ -48262,6 +49853,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1976361586
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1976361583}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 48f49fa45257d3e4ab021c248bd82505, type: 2}
+  equipBucket: 0
 --- !u!1 &1979452262
 GameObject:
   m_ObjectHideFlags: 0
@@ -48791,6 +50396,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2022014153}
   - component: {fileID: 2022014154}
+  - component: {fileID: 2022014155}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_18 (12)
   m_TagString: FakeTree
@@ -48872,6 +50478,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2022014155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2022014152}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &2022650003
 GameObject:
   m_ObjectHideFlags: 0
@@ -48990,6 +50610,7 @@ GameObject:
   - component: {fileID: 2028729440}
   - component: {fileID: 2028729439}
   - component: {fileID: 2028729441}
+  - component: {fileID: 2028729442}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_21
   m_TagString: Well
@@ -49117,6 +50738,20 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.14, y: 0.15}
   m_EdgeRadius: 0
+--- !u!114 &2028729442
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2028729438}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 9e411c77f74b97544ac5ddf0e6253777, type: 2}
+  equipBucket: 1
 --- !u!1 &2032437260
 GameObject:
   m_ObjectHideFlags: 0
@@ -50166,6 +51801,7 @@ GameObject:
   - component: {fileID: 2078741262}
   - component: {fileID: 2078741261}
   - component: {fileID: 2078741263}
+  - component: {fileID: 2078741264}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_12 (3)
   m_TagString: Tree
@@ -50284,6 +51920,20 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.16, y: 0.17}
   m_Direction: 0
+--- !u!114 &2078741264
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2078741260}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 11400000, guid: 48f49fa45257d3e4ab021c248bd82505, type: 2}
+  equipBucket: 0
 --- !u!1 &2083150857
 GameObject:
   m_ObjectHideFlags: 0
@@ -51150,6 +52800,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2115771344}
   - component: {fileID: 2115771345}
+  - component: {fileID: 2115771346}
   m_Layer: 0
   m_Name: punyworld-overworld-tileset_13 (10)
   m_TagString: FakeTree
@@ -51231,6 +52882,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2115771346
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2115771343}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e17ec15e3c45d3d4abb78a08c5765d7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceRequest
+  itemreward: {fileID: 0}
+  equipBucket: 0
 --- !u!1 &2117028327
 GameObject:
   m_ObjectHideFlags: 0

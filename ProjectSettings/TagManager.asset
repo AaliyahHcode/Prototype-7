@@ -17,6 +17,7 @@ TagManager:
   - PickAxe
   - Groud
   - Grid
+  - Fruit
   layers:
   - Default
   - TransparentFX

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 
 public class InventoryScript : MonoBehaviour
 {
+    [Header ("Testing if it works")]
     public ItemData fruit;
     public ItemData wood;
     public ItemData coin;

@@ -68,7 +68,7 @@ public class VillagerScript : MonoBehaviour
                 player.EquipPickaxe();
             }
 
-            requestText.text = "Excuse me Chief, please help. I need " + wantedItem.itemName + ". Press D to deliver/give the item.";
+            requestText.text = "Excuse me Chief, please help. I need " + wantedItem.itemName + ". Press G to grab item and D to deliver/give the item.";
         }
     }
 
