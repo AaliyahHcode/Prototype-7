@@ -1,6 +1,7 @@
 using UnityEngine;
 using TMPro;
 using System.ComponentModel;
+using JetBrains.Annotations;
 
 public class VillagerScript : MonoBehaviour
 {
@@ -9,34 +10,21 @@ public class VillagerScript : MonoBehaviour
     // when the player collides with the villager (both have tags) the villager says what item they want (treasure [coins], tree [wood or fruit], well [water])
     // if its treasure or tree then the player keeps their pickaxe, if its the well then the pickaxe tool changes to a bucket sprite that should be a child under the player
 
-    public PlayerScript.ItemType wantedItem;
-    public TextMeshProUGUI requestText;
+    public ItemData wantedItem; //current request
+    public TextMeshProUGUI requestText; //For UI
     private bool playerNearby;
+    public ItemData[] possibleRequests; // possible request
+    private InventoryScript playerInventory;
     private PlayerScript player;
     private VillagerManager villagerManager;
     
 
     void Start()
     {
-
         villagerManager = FindAnyObjectByType<VillagerManager>();
-
-        int randomRequest = Random.Range(0, 4);
-        switch (randomRequest) 
-        { 
-            case 0:
-                wantedItem = PlayerScript.ItemType.Fruit; break;
-
-            case 1:
-                wantedItem = PlayerScript.ItemType.Wood; break;
-
-            case 2:
-                wantedItem= PlayerScript.ItemType.Coin;break;
-
-            case 3:
-                wantedItem = PlayerScript.ItemType.Water; break;
-        }
-        requestText.text = "Need: " + wantedItem;
+        wantedItem = possibleRequests[Random.Range(0, possibleRequests.Length)]; //pick random item to request
+        
+        requestText.text = "Need: " + wantedItem.itemName;
     }
 
     void Update()
@@ -49,10 +37,10 @@ public class VillagerScript : MonoBehaviour
 
     void GiveItem()
     {
-        if (player.inventory.Contains(wantedItem))
+        if (playerInventory.items.Contains(wantedItem))
         {
             Debug.Log("Villager helped");
-            player.inventory.Remove(wantedItem);
+            playerInventory.items.Remove(wantedItem);
             player.EquipPickaxe();
             villagerManager.SpawnVillager();
 
@@ -60,7 +48,7 @@ public class VillagerScript : MonoBehaviour
         }
         else
         {
-            Debug.Log("Wrong Item");
+            Debug.Log("You dont have " + wantedItem.itemName );
         }
     }
 
@@ -70,7 +58,17 @@ public class VillagerScript : MonoBehaviour
         {
             playerNearby = true;
             player = other.GetComponent<PlayerScript>();
-            requestText.text = "Excuse me Chief, please help. I need " + wantedItem;
+            playerInventory = other.GetComponent<InventoryScript>();
+            if (wantedItem.itemName == "Water")
+            {
+                player.EquipBucket();
+            }
+            else 
+            {
+                player.EquipPickaxe();
+            }
+
+            requestText.text = "Excuse me Chief, please help. I need " + wantedItem.itemName + ". Press D to deliver/give the item.";
         }
     }
 
@@ -79,6 +77,7 @@ public class VillagerScript : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             playerNearby = false;
+            requestText.text = "Need: " + wantedItem.itemName;
         }
     }
 }

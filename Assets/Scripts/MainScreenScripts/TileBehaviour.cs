@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class HexTileBehaviour : MonoBehaviour
+public class TileBehaviour : MonoBehaviour
 {
     public float moveSpeedmoodify = 1.0f;
     public float jumpheightmodify = 1.0f;

@@ -13,14 +13,10 @@ public class PlayerScript : MonoBehaviour
 
     private bool isMoving = false;
 
-    public List<ItemType> inventory = new List<ItemType>();
-    public int maxInventorySize = 5;
+   
     public GameObject pickaxeSprite;
     public GameObject bucketSprite;
     
-
-  
-
     void Update()
     {
         if (isMoving) return;
@@ -53,18 +49,7 @@ public class PlayerScript : MonoBehaviour
     }
 
     //inventory
-    public bool AddItem(ItemType item)
-    {
-        if (inventory.Count >= maxInventorySize)
-            return false;
-        inventory.Add(item);
-        return true;
-    }
-
-    public enum ItemType
-    {
-        None,Fruit, Wood, Coin, Water
-    }
+   //removed and made a script for inventory since i want it to also be a apart of UI
 
     public void EquipBucket()
     {
