@@ -11,7 +11,7 @@ public class VillagerScript : MonoBehaviour
     // if its treasure or tree then the player keeps their pickaxe, if its the well then the pickaxe tool changes to a bucket sprite that should be a child under the player
 
     public ItemData wantedItem; //current request
-    public TextMeshProUGUI requestText; //For UI
+    private TextMeshProUGUI requestText; //For UI
     private bool playerNearby;
     public ItemData[] possibleRequests; // possible request
     private InventoryScript playerInventory;
@@ -22,6 +22,7 @@ public class VillagerScript : MonoBehaviour
     void Start()
     {
         villagerManager = FindAnyObjectByType<VillagerManager>();
+        requestText = GameObject.Find("RequestText").GetComponent<TextMeshProUGUI>();
         wantedItem = possibleRequests[Random.Range(0, possibleRequests.Length)]; //pick random item to request
         
         requestText.text = "Need: " + wantedItem.itemName;
