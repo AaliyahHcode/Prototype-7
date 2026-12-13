@@ -251,8 +251,6 @@ MonoBehaviour:
   hexHeight: 4
   jumpHeight: 0.3
   moveTime: 0.2
-  inventory: 
-  maxInventorySize: 5
   pickaxeSprite: {fileID: 4580752421070091486}
   bucketSprite: {fileID: 2070864357250761967}
 --- !u!50 &3898673291376325874
@@ -331,7 +329,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca62c3b6b54a94b46b94f6688beb43de, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GetFruit
-  itemEquippedWith: {fileID: 0}
 --- !u!1001 &1105703203232328206
 PrefabInstance:
   m_ObjectHideFlags: 0

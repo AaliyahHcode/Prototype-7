@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 
 public class InventoryScript : MonoBehaviour
 {
@@ -55,5 +56,12 @@ public class InventoryScript : MonoBehaviour
         items.Remove(item);
     }
 
+    public void RemoveOne(int slot)
+    {
+        if (slot < 0 || slot >= items.Count)
+            return;
+        Debug.Log("Removed " + items[slot].itemName);
+        items.RemoveAt(slot);
+    }
 
 }

@@ -18,6 +18,8 @@ TagManager:
   - Groud
   - Grid
   - Fruit
+  - Snake
+  - Boar
   layers:
   - Default
   - TransparentFX

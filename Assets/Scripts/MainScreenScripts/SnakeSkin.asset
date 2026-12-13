@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2321e1c570f76234cb893668ff599fda, type: 3}
   m_Name: SnakeSkin
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  icon: {fileID: -6436930975902703490, guid: 3a027315ad6885d4f85d3a938d8536c6, type: 3}
+  icon: {fileID: 666865104131547124, guid: 66b364643bffad04888686d8698c1134, type: 3}
   itemName: SnakeSkin
   value: 1

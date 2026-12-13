@@ -1,10 +1,22 @@
 fileFormatVersion: 2
-guid: b1ce3816ada15f24a90288b678c1cdfc
+guid: 58e60dcf6f7cdb14bbad3361f67975c3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6411286039087242383
-    second: IMG_2276_0
+      213: 1717282361302056402
+    second: ChiefSheet_0
+  - first:
+      213: -8108542216566111883
+    second: ChiefSheet_1
+  - first:
+      213: -7849902863719493492
+    second: ChiefSheet_2
+  - first:
+      213: 6104347443383804112
+    second: ChiefSheet_3
+  - first:
+      213: -1857793840890564615
+    second: ChiefSheet_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,23 +125,111 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: IMG_2276_0
+      name: ChiefSheet_0
       rect:
         serializedVersion: 2
-        x: 151
-        y: 271
-        width: 482
-        height: 522
+        x: 179
+        y: 350
+        width: 119
+        height: 164
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 173a8ced0598607a0800000000000000
-      internalID: -6411286039087242383
+      spriteID: 2ddf374853305d710800000000000000
+      internalID: 1717282361302056402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChiefSheet_1
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 341
+        width: 119
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571815f90dba87f80800000000000000
+      internalID: -8108542216566111883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChiefSheet_2
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 350
+        width: 164
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c809dae9fea8f0390800000000000000
+      internalID: -7849902863719493492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChiefSheet_3
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 341
+        width: 119
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 1, y: 0, z: 1, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0a47458aff6b450800000000000000
+      internalID: 6104347443383804112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChiefSheet_4
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 341
+        width: 119
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff2fcf385ac736e0800000000000000
+      internalID: -1857793840890564615
       vertices: []
       indices: 
       edges: []
@@ -138,7 +238,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 7fb86a21730365648b7fe6f55d4f55e6
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +248,11 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      IMG_2276_0: -6411286039087242383
+      ChiefSheet_0: 1717282361302056402
+      ChiefSheet_1: -8108542216566111883
+      ChiefSheet_2: -7849902863719493492
+      ChiefSheet_3: 6104347443383804112
+      ChiefSheet_4: -1857793840890564615
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

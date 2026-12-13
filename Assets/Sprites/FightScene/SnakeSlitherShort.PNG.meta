@@ -1,22 +1,22 @@
 fileFormatVersion: 2
-guid: 595eab14817e31844bdcbe296178f3a9
+guid: 3d90abd6e192af24bb9d89b499742b69
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4895483712441721773
-    second: IMG_2281_0
+      213: 3490532971917712561
+    second: SnakeSlitherShort_0
   - first:
-      213: 2940245551415447743
-    second: IMG_2281_1
+      213: 8212382279083339353
+    second: SnakeSlitherShort_1
   - first:
-      213: 7506671833891122755
-    second: IMG_2281_2
+      213: 5807244218193519538
+    second: SnakeSlitherShort_2
   - first:
-      213: 3860302620047993335
-    second: IMG_2281_3
+      213: 252139645942629887
+    second: SnakeSlitherShort_3
   - first:
-      213: 706303001580903219
-    second: IMG_2281_4
+      213: -4668869897995118466
+    second: SnakeSlitherShort_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -125,7 +125,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: IMG_2281_0
+      name: SnakeSlitherShort_0
       rect:
         serializedVersion: 2
         x: 79
@@ -140,14 +140,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 35c533c308fbf0cb0800000000000000
-      internalID: -4895483712441721773
+      spriteID: 1bc91fb8e3dd07030800000000000000
+      internalID: 3490532971917712561
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IMG_2281_1
+      name: SnakeSlitherShort_1
       rect:
         serializedVersion: 2
         x: 759
@@ -162,14 +162,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fb05a8c30c9ddc820800000000000000
-      internalID: 2940245551415447743
+      spriteID: 95ea978fb2e38f170800000000000000
+      internalID: 8212382279083339353
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IMG_2281_2
+      name: SnakeSlitherShort_2
       rect:
         serializedVersion: 2
         x: 767
@@ -184,14 +184,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 34ea288c24e0d2860800000000000000
-      internalID: 7506671833891122755
+      spriteID: 2b3ad5d29d9779050800000000000000
+      internalID: 5807244218193519538
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IMG_2281_3
+      name: SnakeSlitherShort_3
       rect:
         serializedVersion: 2
         x: 767
@@ -206,14 +206,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7f96879b7cc829530800000000000000
-      internalID: 3860302620047993335
+      spriteID: ff5043e0ca7cf7300800000000000000
+      internalID: 252139645942629887
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IMG_2281_4
+      name: SnakeSlitherShort_4
       rect:
         serializedVersion: 2
         x: 759
@@ -228,8 +228,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 33b950976da4dc900800000000000000
-      internalID: 706303001580903219
+      spriteID: e789c738097d43fb0800000000000000
+      internalID: -4668869897995118466
       vertices: []
       indices: 
       edges: []
@@ -248,11 +248,11 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      IMG_2281_0: -4895483712441721773
-      IMG_2281_1: 2940245551415447743
-      IMG_2281_2: 7506671833891122755
-      IMG_2281_3: 3860302620047993335
-      IMG_2281_4: 706303001580903219
+      SnakeSlitherShort_0: 3490532971917712561
+      SnakeSlitherShort_1: 8212382279083339353
+      SnakeSlitherShort_2: 5807244218193519538
+      SnakeSlitherShort_3: 252139645942629887
+      SnakeSlitherShort_4: -4668869897995118466
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
