@@ -138,8 +138,18 @@ public class PlayerMoveFightScene : MonoBehaviour
         if (collision.gameObject.CompareTag("Ground"))
         {
             onGround = true;
+            Debug.Log("on ground");
         }
 
+    }
+
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Ground"))
+        {
+            onGround = false;
+            Debug.Log("not on ground");
+        }
     }
 
     private void OnDestroy()  //clear the onpoint reference for the fight scene

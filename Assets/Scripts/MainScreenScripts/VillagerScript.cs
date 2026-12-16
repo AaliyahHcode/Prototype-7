@@ -42,8 +42,13 @@ public class VillagerScript : MonoBehaviour
         {
             Debug.Log("Villager helped");
             playerInventory.items.Remove(wantedItem);
+            GameState.HelpVillager(); //increase helped count
             player.EquipPickaxe();
-            villagerManager.SpawnVillager();
+            //if game not won spawn another villager
+            if (!GameState.HasWon())
+            {
+                villagerManager.SpawnVillager();
+            }
 
             Destroy(gameObject);
         }
