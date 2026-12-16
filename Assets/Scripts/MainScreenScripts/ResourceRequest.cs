@@ -8,6 +8,7 @@ public class ResourceRequest : MonoBehaviour
     {
         if  (inventory.AddItem(itemreward))
         {
+            GameState.Collect(itemreward);
             if (equipBucket)
             {
                 player.EquipBucket();

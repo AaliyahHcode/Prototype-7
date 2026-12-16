@@ -1,16 +1,13 @@
+using UnityEditor.Rendering;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class CharacterHealthbar : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public Slider slider;
+    public void SetHealth(int health, int maxhealth)
     {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
+        slider.maxValue = maxhealth;
+        slider.value = health;
     }
 }

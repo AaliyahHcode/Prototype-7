@@ -16,7 +16,17 @@ public class PlayerScript : MonoBehaviour
    
     public GameObject pickaxeSprite;
     public GameObject bucketSprite;
-    
+    public Vector3 lastTile; //save where the player is at
+
+    void Start()
+    {
+        if (GameState.returning)
+        {
+            transform.position = GameState.playerPosition;
+            GameState.returning = true;
+        }
+        lastTile = transform.position;
+    }
     void Update()
     {
         if (isMoving) return;

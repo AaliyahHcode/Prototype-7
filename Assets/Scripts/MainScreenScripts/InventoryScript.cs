@@ -1,44 +1,24 @@
 using UnityEngine;
 using System.Collections.Generic;
-using Unity.VisualScripting;
 
 public class InventoryScript : MonoBehaviour
 {
-    [Header ("Testing if it works")]
-    public ItemData fruit;
-    public ItemData wood;
-    public ItemData coin;
-    public ItemData water;
-    public ItemData weapon;
-
+ 
     public int maxInventorysize = 5;
-    public List<ItemData> items = new List<ItemData>(); //currentinventory
-
-    private void Update()
+    public List<ItemData> items  //= new List<ItemData>(); //currentinventory //changed for the fightscene and mainscene to have a connected inventory
     {
-        if (Input.GetKeyDown(KeyCode.Alpha1))
-        {
-            AddItem(fruit);
-        }
-        if (Input.GetKeyDown(KeyCode.Alpha2))
-        {
-            AddItem(wood);
-        }
-        if (Input.GetKeyDown(KeyCode.Alpha3))
-        {
-            AddItem(coin);
-        }
-        if (Input.GetKeyDown(KeyCode.Alpha4))
-        {
-            AddItem(water);
-        }
-        if (Input.GetKeyDown(KeyCode.Alpha5))
-        {
-            AddItem(weapon);
-        }
-    }
+        get { return GameState.inBag; }
+    } 
+
+    
     public bool AddItem(ItemData item)
     {
+        if(items == null)
+        {
+            Debug.Log("No assigned item :/");
+            return false;
+        }
+        
         if (items.Count >= maxInventorysize)
         {
             Debug.Log("Full Inventory");

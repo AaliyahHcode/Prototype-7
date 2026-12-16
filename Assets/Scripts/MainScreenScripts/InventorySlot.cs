@@ -28,7 +28,18 @@ public class InventorySlot : MonoBehaviour, IPointerClickHandler
     public void OnPointerClick(PointerEventData eventData)
     {
         Debug.Log("Clicked Slot");
-        inventory.RemoveOne(slot);
+        
+        if(PlayerMoveFightScene.Instance != null ) //in fight scene this allows you to throw by touching
+        {
+            PlayerMoveFightScene.Instance.ThrowFromSlot(slot);
+        }
+        else // for main game scene allowed to remove item by clicking
+        {
+            if (inventory != null)
+            {
+                inventory.RemoveOne(slot);
+            }
+        }
 
     }
 
